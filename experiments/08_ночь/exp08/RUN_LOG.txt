@@ -1,0 +1,17 @@
+[ 0.00 h] SH17 weights: /kaggle/input/datasets/cgvhbjmk/ppe-weights/ppe_I3.pt
+[ 0.01 h] pose + matching cached for 1226 images in 0.7 min
+[ 0.01 h] START R1_sh17_init_m960: yolo11m 960, init = SH17 model I3 (cap 1.70 h)
+[ 1.21 h] DONE R1_sh17_init_m960: train 70 min | test mAP50 0.567
+[ 1.21 h] START R2_negemph_m960: yolo11m 960, COCO init, no_*/none images x3 + cls=1.0 (cap 1.70 h)
+[ 2.82 h] DONE R2_negemph_m960: train 95 min | test mAP50 0.535
+[ 2.82 h] START R7_strongaug_m960: yolo11m 960, COCO init, strong augmentation (cap 1.70 h)
+[ 4.55 h] DONE R7_strongaug_m960: train 102 min | test mAP50 0.558
+[ 4.55 h] START R3_cls7_m960: yolo11m 960, COCO init, 7 classes (cap 1.70 h)
+[ 6.28 h] DONE R3_cls7_m960: train 102 min | test mAP50 0.568
+[ 6.29 h] START R4_baseline_seed1_m960: yolo11m 960, COCO init, native classes, seed 1 (noise estimate) (cap 1.70 h)
+[ 7.92 h] DONE R4_baseline_seed1_m960: train 97 min | test mAP50 0.538
+[ 7.93 h] START R5_m640: yolo11m 640, COCO init (cap 0.70 h)
+[ 8.60 h] DONE R5_m640: train 39 min | test mAP50 0.538
+[ 8.60 h] START R6_s640: yolo11s 640, COCO init (cap 0.45 h)
+[ 9.01 h] DONE R6_s640: train 24 min | test mAP50 0.530
+[ 9.03 h] DONE REF_sh17_I3_zero_shot

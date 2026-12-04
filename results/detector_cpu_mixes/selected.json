@@ -1,0 +1,67 @@
+{
+  "late_vote": [
+    [
+      [
+        "r1",
+        "rtdetr"
+      ],
+      "unanimous",
+      "ensemble",
+      0.6
+    ],
+    1
+  ],
+  "early_vote": [
+    [
+      [
+        "yolo07",
+        "rtdetr"
+      ],
+      "at_least_one",
+      "ensemble",
+      0.5
+    ],
+    1
+  ],
+  "onset_review": [
+    [
+      "rtdetr",
+      "yolo07",
+      "ensemble",
+      0.4,
+      4,
+      1
+    ],
+    1
+  ],
+  "review_and_rescue": [
+    [
+      "yolo07",
+      "rtdetr",
+      "ensemble",
+      0.4,
+      2,
+      2,
+      false
+    ],
+    1
+  ],
+  "three_roles": [
+    [
+      [
+        "rtdetr",
+        "yolo07",
+        "r1"
+      ],
+      [
+        0.5,
+        0.5,
+        0.4
+      ],
+      4,
+      1,
+      true
+    ],
+    1
+  ]
+}

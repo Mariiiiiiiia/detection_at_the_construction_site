@@ -1,0 +1,4 @@
+item,logloss_1feat,logloss_2feat,delta,delta_lo,delta_hi
+helmet,0.345,0.288,-0.059,-0.14,0.033
+vest,0.355,0.357,0.002,-0.009,0.011
+gloves,0.464,0.308,-0.154,-0.252,-0.063

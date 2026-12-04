@@ -1,0 +1,4 @@
+variant,region,n_test_crops,acc,auc
+B_clip_probe,head,122,0.9672131147540983,0.99386816555953
+B_clip_probe,torso,151,0.9602649006622517,0.9869458128078817
+B_clip_probe,hand,127,0.968503937007874,1.0

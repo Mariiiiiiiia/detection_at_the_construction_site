@@ -1,0 +1,4 @@
+variant,region,n_test_crops,acc,auc
+B_dinov2s_probe,head,122,0.9754098360655737,0.9969340827797649
+B_dinov2s_probe,torso,151,0.9668874172185431,0.9950738916256158
+B_dinov2s_probe,hand,127,0.984251968503937,1.0

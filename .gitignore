@@ -1,0 +1,24 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local runtime & downloaded base weights
+.cv_runtime/
+.cv_runtime_assets/
+kaggle_bundle/
+
+# Large model weights & raw video archives (upload to GitHub Releases)
+*.pt
+*.pth
+*.onnx
+05_*.zip
+
+# Local demo renders (keep preview PNGs if desired)
+demo/*.mp4
+demo/*.npz
+
+# Unpublished paper drafts (keep local only)
+docs/literature_review.md
+docs/references.bib

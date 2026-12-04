@@ -1,0 +1,460 @@
+family,parameters,events_missed,false_alarms,violation_frame_fn
+early,"(0.0, None, None, 'ema', 0.35)",0,25,284
+early,"(0.0, 0.35, None, 'ema', 0.35)",0,25,284
+early,"(0.2, None, None, 'ema', 0.5)",0,26,268
+early,"(0.2, 0.35, None, 'ema', 0.5)",0,26,268
+early,"(0.0, None, None, 'ema', 0.5)",0,27,167
+early,"(0.0, 0.35, None, 'ema', 0.5)",0,27,167
+early,"(0.2, None, 0.0, 'ema', 0.5)",0,28,268
+early,"(0.2, 0.35, 0.0, 'ema', 0.5)",0,28,268
+early,"(0.0, None, 0.0, 'ema', 0.35)",0,28,284
+early,"(0.0, 0.35, 0.0, 'ema', 0.35)",0,28,284
+early,"(0.2, None, 0.2, 'ema', 0.5)",0,29,268
+early,"(0.2, 0.35, 0.2, 'ema', 0.5)",0,29,268
+early,"(0.0, None, 0.2, 'ema', 0.35)",0,29,284
+early,"(0.0, 0.35, 0.2, 'ema', 0.35)",0,29,284
+early,"(0.0, None, None, 'ema', 0.2)",0,29,396
+early,"(0.0, 0.35, None, 'ema', 0.2)",0,29,396
+early,"(0.0, None, 0.0, 'ema', 0.5)",0,31,167
+early,"(0.0, 0.35, 0.0, 'ema', 0.5)",0,31,167
+early,"(0.0, None, 0.0, 'ema', 0.2)",0,31,396
+early,"(0.0, None, 0.2, 'ema', 0.2)",0,31,396
+early,"(0.0, 0.35, 0.0, 'ema', 0.2)",0,31,396
+early,"(0.0, 0.35, 0.2, 'ema', 0.2)",0,31,396
+early,"(0.2, None, None, 'ema', 0.35)",0,31,403
+early,"(0.2, 0.35, None, 'ema', 0.35)",0,31,403
+early,"(0.0, None, 0.2, 'ema', 0.5)",0,33,167
+early,"(0.0, 0.35, 0.2, 'ema', 0.5)",0,33,167
+early,"(0.2, None, 0.0, 'ema', 0.35)",0,33,403
+early,"(0.2, None, 0.2, 'ema', 0.35)",0,33,403
+early,"(0.2, 0.35, 0.0, 'ema', 0.35)",0,33,403
+early,"(0.2, 0.35, 0.2, 'ema', 0.35)",0,33,403
+early,"(0.2, None, None, 'window', 0.2)",0,39,391
+early,"(0.2, 0.35, None, 'window', 0.2)",0,39,391
+early,"(0.0, None, None, 'window', 0.35)",0,41,243
+early,"(0.0, 0.35, None, 'window', 0.35)",0,41,243
+early,"(0.2, None, None, 'window', 0.35)",0,42,338
+early,"(0.2, 0.35, None, 'window', 0.35)",0,42,338
+early,"(0.2, None, 0.0, 'window', 0.2)",0,42,391
+early,"(0.2, 0.35, 0.0, 'window', 0.2)",0,42,391
+early,"(0.5, None, None, 'window', 0.5)",0,42,391
+early,"(0.5, 0.35, None, 'window', 0.5)",0,42,391
+early,"(0.0, None, 0.0, 'window', 0.35)",0,43,243
+early,"(0.0, 0.35, 0.0, 'window', 0.35)",0,43,243
+early,"(0.0, None, None, 'window', 0.2)",0,43,318
+early,"(0.0, 0.35, None, 'window', 0.2)",0,43,318
+early,"(0.0, None, None, 'window', 0.5)",0,44,195
+early,"(0.0, 0.35, None, 'window', 0.5)",0,44,195
+early,"(0.2, None, None, 'window', 0.5)",0,44,242
+early,"(0.2, None, 0.0, 'window', 0.5)",0,44,242
+early,"(0.2, 0.35, None, 'window', 0.5)",0,44,242
+early,"(0.2, 0.35, 0.0, 'window', 0.5)",0,44,242
+early,"(0.2, None, 0.2, 'window', 0.2)",0,44,391
+early,"(0.2, 0.35, 0.2, 'window', 0.2)",0,44,391
+early,"(0.5, None, 0.0, 'window', 0.5)",0,44,391
+early,"(0.5, 0.35, 0.0, 'window', 0.5)",0,44,391
+early,"(0.0, None, 0.2, 'window', 0.35)",0,45,243
+early,"(0.0, 0.35, 0.2, 'window', 0.35)",0,45,243
+early,"(0.2, None, 0.0, 'window', 0.35)",0,45,338
+early,"(0.2, 0.35, 0.0, 'window', 0.35)",0,45,338
+early,"(0.0, None, 0.0, 'window', 0.5)",0,46,195
+early,"(0.0, 0.35, 0.0, 'window', 0.5)",0,46,195
+early,"(0.2, None, 0.2, 'window', 0.5)",0,46,242
+early,"(0.2, 0.35, 0.2, 'window', 0.5)",0,46,242
+early,"(0.0, None, 0.0, 'window', 0.2)",0,46,318
+early,"(0.0, 0.35, 0.0, 'window', 0.2)",0,46,318
+early,"(0.5, None, 0.2, 'window', 0.5)",0,46,391
+early,"(0.5, 0.35, 0.2, 'window', 0.5)",0,46,391
+early,"(0.2, None, 0.2, 'window', 0.35)",0,47,338
+early,"(0.2, 0.35, 0.2, 'window', 0.35)",0,47,338
+early,"(0.0, None, 0.2, 'window', 0.5)",0,48,195
+early,"(0.0, 0.35, 0.2, 'window', 0.5)",0,48,195
+early,"(0.0, None, 0.2, 'window', 0.2)",0,48,318
+early,"(0.0, 0.35, 0.2, 'window', 0.2)",0,48,318
+early,"(0.2, None, 0.2, 'ema', 0.2)",2,20,819
+early,"(0.2, 0.35, 0.2, 'ema', 0.2)",2,20,819
+early,"(0.2, None, None, 'ema', 0.2)",2,21,819
+early,"(0.2, 0.35, None, 'ema', 0.2)",2,21,819
+early,"(0.5, None, None, 'ema', 0.5)",2,23,784
+early,"(0.2, None, 0.0, 'ema', 0.2)",2,23,819
+early,"(0.2, 0.35, 0.0, 'ema', 0.2)",2,23,819
+early,"(0.5, 0.35, None, 'ema', 0.5)",2,24,784
+early,"(0.5, None, 0.0, 'ema', 0.5)",2,25,784
+early,"(0.5, None, 0.2, 'ema', 0.5)",2,25,784
+early,"(0.5, 0.35, 0.0, 'ema', 0.5)",2,26,784
+early,"(0.5, 0.35, 0.2, 'ema', 0.5)",2,26,784
+early,"(0.5, None, None, 'window', 0.35)",10,53,4082
+early,"(0.5, 0.35, None, 'window', 0.35)",10,54,3753
+early,"(0.8, None, None, 'window', 0.5)",11,47,4406
+early,"(0.8, 0.35, None, 'window', 0.5)",11,48,4072
+early,"(0.5, None, 0.2, 'window', 0.35)",12,31,4218
+early,"(0.5, 0.35, 0.2, 'window', 0.35)",12,32,3888
+early,"(0.5, None, 0.0, 'window', 0.35)",12,36,4212
+early,"(0.5, 0.35, 0.0, 'window', 0.35)",12,37,3883
+early,"(0.5, 0.35, None, 'ema', 0.35)",13,22,3634
+early,"(0.8, None, 0.2, 'window', 0.5)",13,25,4512
+early,"(0.8, 0.35, 0.2, 'window', 0.5)",13,26,4171
+early,"(0.8, None, 0.0, 'window', 0.5)",13,29,4499
+early,"(0.8, 0.35, 0.0, 'window', 0.5)",13,30,4165
+early,"(0.5, 0.35, 0.2, 'ema', 0.35)",14,11,3755
+early,"(0.5, 0.35, 0.0, 'ema', 0.35)",14,15,3736
+early,"(0.5, None, None, 'ema', 0.35)",14,23,4025
+early,"(0.5, None, 0.2, 'ema', 0.35)",15,11,4158
+early,"(0.5, None, 0.0, 'ema', 0.35)",15,15,4127
+early,"(0.8, 0.35, None, 'window', 0.35)",15,30,4774
+early,"(0.8, 0.35, 0.2, 'window', 0.35)",16,16,4826
+early,"(0.5, 0.35, 0.2, 'window', 0.2)",16,16,4912
+early,"(0.8, 0.35, 0.0, 'window', 0.35)",16,18,4801
+early,"(0.5, 0.35, 0.0, 'window', 0.2)",16,18,4887
+early,"(0.5, 0.35, None, 'window', 0.2)",16,30,4874
+early,"(0.8, None, None, 'window', 0.35)",16,30,5151
+early,"(0.8, 0.35, 0.2, 'ema', 0.5)",17,11,4068
+early,"(0.8, 0.35, 0.0, 'ema', 0.5)",17,16,4045
+early,"(0.8, None, 0.2, 'window', 0.35)",17,16,5207
+early,"(0.5, None, 0.2, 'window', 0.2)",17,16,5303
+early,"(0.8, None, 0.0, 'window', 0.35)",17,18,5178
+early,"(0.5, None, 0.0, 'window', 0.2)",17,18,5276
+early,"(0.8, 0.35, None, 'ema', 0.5)",17,27,4004
+early,"(0.5, None, None, 'window', 0.2)",17,30,5263
+early,"(0.8, 0.35, 0.2, 'window', 0.2)",18,6,5248
+early,"(0.8, None, 0.2, 'ema', 0.5)",18,11,4465
+early,"(0.8, 0.35, 0.0, 'window', 0.2)",18,11,5232
+early,"(0.8, None, 0.0, 'ema', 0.5)",18,16,4440
+early,"(0.8, 0.35, None, 'window', 0.2)",18,19,5232
+early,"(0.8, None, None, 'ema', 0.5)",18,26,4399
+early,"(0.5, 0.35, 0.2, 'ema', 0.2)",19,3,5128
+early,"(0.8, 0.35, 0.2, 'ema', 0.35)",19,5,4979
+early,"(0.5, 0.35, 0.0, 'ema', 0.2)",19,5,5127
+early,"(0.8, None, 0.2, 'window', 0.2)",19,6,5626
+early,"(0.8, 0.35, 0.0, 'ema', 0.35)",19,8,4971
+early,"(0.5, 0.35, None, 'ema', 0.2)",19,8,5121
+early,"(0.8, 0.35, None, 'ema', 0.35)",19,11,4966
+early,"(0.8, None, 0.0, 'window', 0.2)",19,11,5603
+early,"(0.8, None, None, 'window', 0.2)",19,19,5603
+early,"(0.5, None, 0.2, 'ema', 0.2)",20,3,5497
+early,"(0.8, None, 0.2, 'ema', 0.35)",20,5,5358
+early,"(0.5, None, 0.0, 'ema', 0.2)",20,5,5488
+early,"(0.8, None, 0.0, 'ema', 0.35)",20,8,5337
+early,"(0.5, None, None, 'ema', 0.2)",20,8,5482
+early,"(0.8, None, None, 'ema', 0.35)",20,11,5332
+early,"(0.8, 0.35, 0.2, 'ema', 0.2)",22,3,5541
+early,"(0.8, 0.35, 0.0, 'ema', 0.2)",22,5,5538
+early,"(0.8, 0.35, None, 'ema', 0.2)",22,6,5532
+early,"(0.8, None, 0.2, 'ema', 0.2)",23,3,5889
+early,"(0.8, None, 0.0, 'ema', 0.2)",23,5,5877
+early,"(0.8, None, None, 'ema', 0.2)",23,6,5871
+late,"(('ema', 'helmet_timeout', 'crop_window'), 'majority')",0,25,275
+late,"(('ema', 'crop_window', 'crop_onset'), 'majority')",0,25,275
+late,"(('helmet_timeout', 'crop_window', 'crop_onset'), 'majority')",0,25,275
+late,"(('ema', 'helmet_timeout', 'crop_window', 'crop_onset'), 'majority')",0,25,275
+late,"(('visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'majority')",0,25,275
+late,"(('ema', 'helmet_timeout'), 'unanimous')",0,25,316
+late,"(('helmet_timeout', 'crop_onset'), 'majority')",0,25,316
+late,"(('helmet_timeout', 'crop_onset'), 'any_missing')",0,25,316
+late,"(('ema', 'crop_onset'), 'unanimous')",0,25,320
+late,"(('helmet_timeout', 'crop_onset'), 'unanimous')",0,25,320
+late,"(('ema', 'helmet_timeout', 'crop_onset'), 'unanimous')",0,25,320
+late,"(('visible_window', 'helmet_timeout', 'crop_window'), 'majority')",0,25,322
+late,"(('visible_window', 'crop_window', 'crop_onset'), 'majority')",0,25,322
+late,"(('visible_window', 'helmet_timeout'), 'unanimous')",0,25,363
+late,"(('ema', 'visible_window', 'helmet_timeout'), 'unanimous')",0,25,363
+late,"(('visible_window', 'crop_onset'), 'unanimous')",0,25,367
+late,"(('ema', 'visible_window', 'crop_onset'), 'unanimous')",0,25,367
+late,"(('visible_window', 'helmet_timeout', 'crop_onset'), 'unanimous')",0,25,367
+late,"(('ema', 'visible_window', 'helmet_timeout', 'crop_onset'), 'unanimous')",0,25,367
+late,"(('helmet_timeout', 'crop_window'), 'any_missing')",0,26,275
+late,"(('helmet_timeout', 'crop_window', 'crop_onset'), 'any_missing')",0,26,275
+late,"(('ema', 'visible_window', 'helmet_timeout', 'crop_window'), 'majority')",0,26,275
+late,"(('ema', 'visible_window', 'crop_window', 'crop_onset'), 'majority')",0,26,275
+late,"(('ema', 'visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'majority')",0,26,275
+late,"(('crop_window', 'crop_onset'), 'any_missing')",0,26,279
+late,"(('ema', 'visible_window'), 'majority')",0,26,306
+late,"(('ema', 'visible_window'), 'any_missing')",0,26,306
+late,"(('visible_window', 'helmet_timeout'), 'majority')",0,26,306
+late,"(('visible_window', 'helmet_timeout'), 'any_missing')",0,26,306
+late,"(('visible_window', 'crop_onset'), 'majority')",0,26,306
+late,"(('visible_window', 'crop_onset'), 'any_missing')",0,26,306
+late,"(('ema', 'visible_window', 'helmet_timeout'), 'majority')",0,26,306
+late,"(('ema', 'visible_window', 'helmet_timeout'), 'any_missing')",0,26,306
+late,"(('ema', 'visible_window', 'crop_onset'), 'majority')",0,26,306
+late,"(('ema', 'visible_window', 'crop_onset'), 'any_missing')",0,26,306
+late,"(('visible_window', 'helmet_timeout', 'crop_onset'), 'majority')",0,26,306
+late,"(('visible_window', 'helmet_timeout', 'crop_onset'), 'any_missing')",0,26,306
+late,"(('ema', 'visible_window', 'helmet_timeout', 'crop_onset'), 'majority')",0,26,306
+late,"(('ema', 'visible_window', 'helmet_timeout', 'crop_onset'), 'any_missing')",0,26,306
+late,"(('ema', 'helmet_timeout'), 'majority')",0,26,316
+late,"(('ema', 'helmet_timeout'), 'any_missing')",0,26,316
+late,"(('ema', 'crop_onset'), 'majority')",0,26,316
+late,"(('ema', 'crop_onset'), 'any_missing')",0,26,316
+late,"(('ema', 'helmet_timeout', 'crop_onset'), 'majority')",0,26,316
+late,"(('ema', 'helmet_timeout', 'crop_onset'), 'any_missing')",0,26,316
+late,"(('ema', 'visible_window', 'crop_window'), 'majority')",0,26,322
+late,"(('ema', 'visible_window'), 'unanimous')",0,26,363
+late,"(('ema', 'visible_window', 'crop_window'), 'any_missing')",0,27,265
+late,"(('visible_window', 'helmet_timeout', 'crop_window'), 'any_missing')",0,27,265
+late,"(('visible_window', 'crop_window', 'crop_onset'), 'any_missing')",0,27,265
+late,"(('ema', 'visible_window', 'helmet_timeout', 'crop_window'), 'any_missing')",0,27,265
+late,"(('ema', 'visible_window', 'crop_window', 'crop_onset'), 'any_missing')",0,27,265
+late,"(('visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'any_missing')",0,27,265
+late,"(('ema', 'visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'any_missing')",0,27,265
+late,"(('window', 'visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'majority')",0,27,269
+late,"(('ema', 'crop_window'), 'any_missing')",0,27,275
+late,"(('ema', 'helmet_timeout', 'crop_window'), 'any_missing')",0,27,275
+late,"(('ema', 'crop_window', 'crop_onset'), 'any_missing')",0,27,275
+late,"(('ema', 'window', 'helmet_timeout', 'crop_window'), 'majority')",0,27,275
+late,"(('ema', 'window', 'crop_window', 'crop_onset'), 'majority')",0,27,275
+late,"(('ema', 'helmet_timeout', 'crop_window', 'crop_onset'), 'any_missing')",0,27,275
+late,"(('window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'majority')",0,27,275
+late,"(('ema', 'window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'majority')",0,27,275
+late,"(('ema', 'window', 'visible_window'), 'majority')",0,27,281
+late,"(('ema', 'window', 'visible_window'), 'any_missing')",0,27,281
+late,"(('window', 'visible_window', 'helmet_timeout'), 'majority')",0,27,281
+late,"(('window', 'visible_window', 'helmet_timeout'), 'any_missing')",0,27,281
+late,"(('window', 'visible_window', 'crop_onset'), 'majority')",0,27,281
+late,"(('window', 'visible_window', 'crop_onset'), 'any_missing')",0,27,281
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout'), 'majority')",0,27,281
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout'), 'any_missing')",0,27,281
+late,"(('ema', 'window', 'visible_window', 'crop_onset'), 'majority')",0,27,281
+late,"(('ema', 'window', 'visible_window', 'crop_onset'), 'any_missing')",0,27,281
+late,"(('window', 'visible_window', 'helmet_timeout', 'crop_onset'), 'majority')",0,27,281
+late,"(('window', 'visible_window', 'helmet_timeout', 'crop_onset'), 'any_missing')",0,27,281
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout', 'crop_onset'), 'majority')",0,27,281
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout', 'crop_onset'), 'any_missing')",0,27,281
+late,"(('window', 'helmet_timeout'), 'majority')",0,27,285
+late,"(('window', 'helmet_timeout'), 'any_missing')",0,27,285
+late,"(('window', 'crop_onset'), 'majority')",0,27,285
+late,"(('window', 'crop_onset'), 'any_missing')",0,27,285
+late,"(('window', 'helmet_timeout', 'crop_onset'), 'majority')",0,27,285
+late,"(('window', 'helmet_timeout', 'crop_onset'), 'any_missing')",0,27,285
+late,"(('window', 'visible_window'), 'majority')",0,27,304
+late,"(('window', 'visible_window'), 'any_missing')",0,27,304
+late,"(('ema', 'window'), 'unanimous')",0,27,372
+late,"(('window', 'helmet_timeout'), 'unanimous')",0,27,372
+late,"(('ema', 'window', 'helmet_timeout'), 'unanimous')",0,27,372
+late,"(('window', 'crop_onset'), 'unanimous')",0,27,376
+late,"(('ema', 'window', 'crop_onset'), 'unanimous')",0,27,376
+late,"(('window', 'helmet_timeout', 'crop_onset'), 'unanimous')",0,27,376
+late,"(('ema', 'window', 'helmet_timeout', 'crop_onset'), 'unanimous')",0,27,376
+late,"(('ema', 'window', 'visible_window'), 'unanimous')",0,27,396
+late,"(('window', 'visible_window', 'helmet_timeout'), 'unanimous')",0,27,396
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout'), 'unanimous')",0,27,396
+late,"(('window', 'visible_window', 'crop_onset'), 'unanimous')",0,27,400
+late,"(('ema', 'window', 'visible_window', 'crop_onset'), 'unanimous')",0,27,400
+late,"(('window', 'visible_window', 'helmet_timeout', 'crop_onset'), 'unanimous')",0,27,400
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout', 'crop_onset'), 'unanimous')",0,27,400
+late,"(('ema', 'window', 'visible_window', 'crop_window'), 'any_missing')",0,28,240
+late,"(('window', 'visible_window', 'helmet_timeout', 'crop_window'), 'any_missing')",0,28,240
+late,"(('window', 'visible_window', 'crop_window', 'crop_onset'), 'any_missing')",0,28,240
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout', 'crop_window'), 'any_missing')",0,28,240
+late,"(('ema', 'window', 'visible_window', 'crop_window', 'crop_onset'), 'any_missing')",0,28,240
+late,"(('window', 'visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'any_missing')",0,28,240
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'any_missing')",0,28,240
+late,"(('window', 'helmet_timeout', 'crop_window'), 'any_missing')",0,28,244
+late,"(('window', 'crop_window', 'crop_onset'), 'any_missing')",0,28,244
+late,"(('window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'any_missing')",0,28,244
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout', 'crop_window'), 'majority')",0,28,269
+late,"(('ema', 'window', 'visible_window', 'crop_window', 'crop_onset'), 'majority')",0,28,269
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'majority')",0,28,269
+late,"(('ema', 'window'), 'majority')",0,28,285
+late,"(('ema', 'window'), 'any_missing')",0,28,285
+late,"(('ema', 'window', 'helmet_timeout'), 'majority')",0,28,285
+late,"(('ema', 'window', 'helmet_timeout'), 'any_missing')",0,28,285
+late,"(('ema', 'window', 'crop_onset'), 'majority')",0,28,285
+late,"(('ema', 'window', 'crop_onset'), 'any_missing')",0,28,285
+late,"(('ema', 'window', 'helmet_timeout', 'crop_onset'), 'majority')",0,28,285
+late,"(('ema', 'window', 'helmet_timeout', 'crop_onset'), 'any_missing')",0,28,285
+late,"(('window', 'visible_window', 'helmet_timeout', 'crop_window'), 'majority')",0,28,292
+late,"(('window', 'visible_window', 'crop_window', 'crop_onset'), 'majority')",0,28,292
+late,"(('visible_window', 'crop_window'), 'any_missing')",0,28,312
+late,"(('window', 'visible_window'), 'unanimous')",0,28,390
+late,"(('ema', 'window', 'crop_window'), 'any_missing')",0,29,244
+late,"(('ema', 'window', 'helmet_timeout', 'crop_window'), 'any_missing')",0,29,244
+late,"(('ema', 'window', 'crop_window', 'crop_onset'), 'any_missing')",0,29,244
+late,"(('ema', 'window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'any_missing')",0,29,244
+late,"(('window', 'visible_window', 'crop_window'), 'any_missing')",0,29,263
+late,"(('ema', 'window', 'visible_window', 'crop_window'), 'majority')",0,29,292
+late,"(('ema', 'window', 'crop_window'), 'majority')",0,30,331
+late,"(('window', 'helmet_timeout', 'crop_window'), 'majority')",0,30,331
+late,"(('window', 'crop_window', 'crop_onset'), 'majority')",0,30,331
+late,"(('window', 'visible_window', 'crop_window'), 'majority')",0,30,349
+late,"(('window', 'crop_window'), 'any_missing')",0,31,300
+late,"(('crop_window', 'crop_onset'), 'majority')",2,78,2724
+late,"(('ema', 'crop_window'), 'majority')",2,79,2720
+late,"(('helmet_timeout', 'crop_window'), 'majority')",2,79,2720
+late,"(('visible_window', 'crop_window'), 'majority')",2,80,2720
+late,"(('window', 'crop_window'), 'majority')",2,82,2720
+late,"(('ema', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('window', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('visible_window', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('helmet_timeout', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('ema', 'window', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('ema', 'visible_window', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('ema', 'helmet_timeout', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('ema', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('window', 'visible_window', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('window', 'helmet_timeout', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('window', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('visible_window', 'helmet_timeout', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('visible_window', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('helmet_timeout', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('ema', 'window', 'visible_window', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('ema', 'window', 'helmet_timeout', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('ema', 'window', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('ema', 'visible_window', 'helmet_timeout', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('ema', 'visible_window', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('ema', 'helmet_timeout', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('window', 'visible_window', 'helmet_timeout', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('window', 'visible_window', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout', 'crop_window'), 'unanimous')",7,32,3165
+late,"(('ema', 'window', 'visible_window', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('ema', 'window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('ema', 'visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('window', 'visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+late,"(('ema', 'window', 'visible_window', 'helmet_timeout', 'crop_window', 'crop_onset'), 'unanimous')",7,32,3165
+rescue,"('crop_onset', (1,), 2, 'crop')",0,25,320
+rescue,"('crop_onset', (1,), 2, 'bare')",0,25,320
+rescue,"('crop_onset', (1,), 4, 'crop')",0,25,320
+rescue,"('crop_onset', (1,), 4, 'bare')",0,25,320
+rescue,"('crop_onset', (1,), 6, 'crop')",0,25,320
+rescue,"('crop_onset', (1,), 6, 'bare')",0,25,320
+rescue,"('crop_onset', (1,), 10, 'crop')",0,25,320
+rescue,"('crop_onset', (1,), 10, 'bare')",0,25,320
+rescue,"('crop_onset', (2,), 2, 'raw')",0,25,320
+rescue,"('crop_onset', (2,), 2, 'crop')",0,25,320
+rescue,"('crop_onset', (2,), 2, 'bare')",0,25,320
+rescue,"('crop_onset', (2,), 4, 'raw')",0,25,320
+rescue,"('crop_onset', (2,), 4, 'crop')",0,25,320
+rescue,"('crop_onset', (2,), 4, 'bare')",0,25,320
+rescue,"('crop_onset', (2,), 6, 'raw')",0,25,320
+rescue,"('crop_onset', (2,), 6, 'crop')",0,25,320
+rescue,"('crop_onset', (2,), 6, 'bare')",0,25,320
+rescue,"('crop_onset', (2,), 10, 'raw')",0,25,320
+rescue,"('crop_onset', (2,), 10, 'crop')",0,25,320
+rescue,"('crop_onset', (2,), 10, 'bare')",0,25,320
+rescue,"('crop_onset', (0, 1, 2), 2, 'crop')",0,25,320
+rescue,"('crop_onset', (0, 1, 2), 2, 'bare')",0,25,320
+rescue,"('crop_onset', (0, 1, 2), 4, 'crop')",0,25,320
+rescue,"('crop_onset', (0, 1, 2), 4, 'bare')",0,25,320
+rescue,"('crop_onset', (0, 1, 2), 6, 'crop')",0,25,320
+rescue,"('crop_onset', (0, 1, 2), 6, 'bare')",0,25,320
+rescue,"('crop_onset', (0, 1, 2), 10, 'crop')",0,25,320
+rescue,"('crop_onset', (0, 1, 2), 10, 'bare')",0,25,320
+rescue,"('ema', (1,), 2, 'crop')",0,26,316
+rescue,"('ema', (1,), 2, 'bare')",0,26,316
+rescue,"('ema', (1,), 4, 'crop')",0,26,316
+rescue,"('ema', (1,), 4, 'bare')",0,26,316
+rescue,"('ema', (1,), 6, 'crop')",0,26,316
+rescue,"('ema', (1,), 6, 'bare')",0,26,316
+rescue,"('ema', (1,), 10, 'crop')",0,26,316
+rescue,"('ema', (1,), 10, 'bare')",0,26,316
+rescue,"('ema', (2,), 2, 'raw')",0,26,316
+rescue,"('ema', (2,), 2, 'crop')",0,26,316
+rescue,"('ema', (2,), 2, 'bare')",0,26,316
+rescue,"('ema', (2,), 4, 'raw')",0,26,316
+rescue,"('ema', (2,), 4, 'crop')",0,26,316
+rescue,"('ema', (2,), 4, 'bare')",0,26,316
+rescue,"('ema', (2,), 6, 'raw')",0,26,316
+rescue,"('ema', (2,), 6, 'crop')",0,26,316
+rescue,"('ema', (2,), 6, 'bare')",0,26,316
+rescue,"('ema', (2,), 10, 'raw')",0,26,316
+rescue,"('ema', (2,), 10, 'crop')",0,26,316
+rescue,"('ema', (2,), 10, 'bare')",0,26,316
+rescue,"('ema', (0, 1, 2), 2, 'crop')",0,26,316
+rescue,"('ema', (0, 1, 2), 2, 'bare')",0,26,316
+rescue,"('ema', (0, 1, 2), 4, 'crop')",0,26,316
+rescue,"('ema', (0, 1, 2), 4, 'bare')",0,26,316
+rescue,"('ema', (0, 1, 2), 6, 'crop')",0,26,316
+rescue,"('ema', (0, 1, 2), 6, 'bare')",0,26,316
+rescue,"('ema', (0, 1, 2), 10, 'crop')",0,26,316
+rescue,"('ema', (0, 1, 2), 10, 'bare')",0,26,316
+rescue,"('visible_window', (1,), 2, 'crop')",0,26,353
+rescue,"('visible_window', (1,), 2, 'bare')",0,26,353
+rescue,"('visible_window', (1,), 4, 'crop')",0,26,353
+rescue,"('visible_window', (1,), 4, 'bare')",0,26,353
+rescue,"('visible_window', (1,), 6, 'crop')",0,26,353
+rescue,"('visible_window', (1,), 6, 'bare')",0,26,353
+rescue,"('visible_window', (1,), 10, 'crop')",0,26,353
+rescue,"('visible_window', (1,), 10, 'bare')",0,26,353
+rescue,"('visible_window', (2,), 2, 'raw')",0,26,353
+rescue,"('visible_window', (2,), 2, 'crop')",0,26,353
+rescue,"('visible_window', (2,), 2, 'bare')",0,26,353
+rescue,"('visible_window', (2,), 4, 'raw')",0,26,353
+rescue,"('visible_window', (2,), 4, 'crop')",0,26,353
+rescue,"('visible_window', (2,), 4, 'bare')",0,26,353
+rescue,"('visible_window', (2,), 6, 'raw')",0,26,353
+rescue,"('visible_window', (2,), 6, 'crop')",0,26,353
+rescue,"('visible_window', (2,), 6, 'bare')",0,26,353
+rescue,"('visible_window', (2,), 10, 'raw')",0,26,353
+rescue,"('visible_window', (2,), 10, 'crop')",0,26,353
+rescue,"('visible_window', (2,), 10, 'bare')",0,26,353
+rescue,"('visible_window', (0, 1, 2), 2, 'crop')",0,26,353
+rescue,"('visible_window', (0, 1, 2), 2, 'bare')",0,26,353
+rescue,"('visible_window', (0, 1, 2), 4, 'crop')",0,26,353
+rescue,"('visible_window', (0, 1, 2), 4, 'bare')",0,26,353
+rescue,"('visible_window', (0, 1, 2), 6, 'crop')",0,26,353
+rescue,"('visible_window', (0, 1, 2), 6, 'bare')",0,26,353
+rescue,"('visible_window', (0, 1, 2), 10, 'crop')",0,26,353
+rescue,"('visible_window', (0, 1, 2), 10, 'bare')",0,26,353
+rescue,"('crop_onset', (0, 1, 2), 10, 'raw')",0,27,251
+rescue,"('crop_onset', (1,), 10, 'raw')",0,27,261
+rescue,"('ema', (0, 1, 2), 10, 'raw')",0,28,247
+rescue,"('visible_window', (0, 1, 2), 10, 'raw')",0,28,253
+rescue,"('ema', (1,), 10, 'raw')",0,28,257
+rescue,"('visible_window', (1,), 10, 'raw')",0,28,292
+rescue,"('crop_onset', (1,), 6, 'raw')",0,29,237
+rescue,"('ema', (1,), 6, 'raw')",0,30,233
+rescue,"('visible_window', (1,), 6, 'raw')",0,30,268
+rescue,"('crop_onset', (0, 1, 2), 6, 'raw')",0,31,223
+rescue,"('ema', (0, 1, 2), 6, 'raw')",0,32,219
+rescue,"('visible_window', (0, 1, 2), 6, 'raw')",0,32,221
+rescue,"('crop_onset', (1,), 4, 'raw')",0,33,219
+rescue,"('ema', (1,), 4, 'raw')",0,34,215
+rescue,"('visible_window', (1,), 4, 'raw')",0,34,250
+rescue,"('crop_onset', (0, 1, 2), 4, 'raw')",0,37,203
+rescue,"('crop_onset', (1,), 2, 'raw')",0,38,197
+rescue,"('ema', (0, 1, 2), 4, 'raw')",0,38,199
+rescue,"('visible_window', (0, 1, 2), 4, 'raw')",0,38,199
+rescue,"('visible_window', (1,), 2, 'raw')",0,38,228
+rescue,"('ema', (1,), 2, 'raw')",0,39,193
+rescue,"('visible_window', (0, 1, 2), 2, 'raw')",0,44,173
+rescue,"('crop_onset', (0, 1, 2), 2, 'raw')",0,44,176
+rescue,"('ema', (0, 1, 2), 2, 'raw')",0,45,174
+helmet_rescue,"('crop_onset', (0,), 10, 'raw')",0,25,310
+helmet_rescue,"('crop_onset', (0,), 2, 'crop')",0,25,320
+helmet_rescue,"('crop_onset', (0,), 2, 'bare')",0,25,320
+helmet_rescue,"('crop_onset', (0,), 4, 'crop')",0,25,320
+helmet_rescue,"('crop_onset', (0,), 4, 'bare')",0,25,320
+helmet_rescue,"('crop_onset', (0,), 6, 'crop')",0,25,320
+helmet_rescue,"('crop_onset', (0,), 6, 'bare')",0,25,320
+helmet_rescue,"('crop_onset', (0,), 10, 'crop')",0,25,320
+helmet_rescue,"('crop_onset', (0,), 10, 'bare')",0,25,320
+helmet_rescue,"('ema', (0,), 10, 'raw')",0,26,306
+helmet_rescue,"('visible_window', (0,), 10, 'raw')",0,26,314
+helmet_rescue,"('ema', (0,), 2, 'crop')",0,26,316
+helmet_rescue,"('ema', (0,), 2, 'bare')",0,26,316
+helmet_rescue,"('ema', (0,), 4, 'crop')",0,26,316
+helmet_rescue,"('ema', (0,), 4, 'bare')",0,26,316
+helmet_rescue,"('ema', (0,), 6, 'crop')",0,26,316
+helmet_rescue,"('ema', (0,), 6, 'bare')",0,26,316
+helmet_rescue,"('ema', (0,), 10, 'crop')",0,26,316
+helmet_rescue,"('ema', (0,), 10, 'bare')",0,26,316
+helmet_rescue,"('visible_window', (0,), 2, 'crop')",0,26,353
+helmet_rescue,"('visible_window', (0,), 2, 'bare')",0,26,353
+helmet_rescue,"('visible_window', (0,), 4, 'crop')",0,26,353
+helmet_rescue,"('visible_window', (0,), 4, 'bare')",0,26,353
+helmet_rescue,"('visible_window', (0,), 6, 'crop')",0,26,353
+helmet_rescue,"('visible_window', (0,), 6, 'bare')",0,26,353
+helmet_rescue,"('visible_window', (0,), 10, 'crop')",0,26,353
+helmet_rescue,"('visible_window', (0,), 10, 'bare')",0,26,353
+helmet_rescue,"('crop_onset', (0,), 6, 'raw')",0,27,306
+helmet_rescue,"('ema', (0,), 6, 'raw')",0,28,302
+helmet_rescue,"('visible_window', (0,), 6, 'raw')",0,28,306
+helmet_rescue,"('crop_onset', (0,), 4, 'raw')",0,29,304
+helmet_rescue,"('ema', (0,), 4, 'raw')",0,30,300
+helmet_rescue,"('visible_window', (0,), 4, 'raw')",0,30,302
+helmet_rescue,"('crop_onset', (0,), 2, 'raw')",0,31,299
+helmet_rescue,"('ema', (0,), 2, 'raw')",0,32,297
+helmet_rescue,"('visible_window', (0,), 2, 'raw')",0,32,298

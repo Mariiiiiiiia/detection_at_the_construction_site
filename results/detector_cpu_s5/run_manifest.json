@@ -1,0 +1,35 @@
+{
+  "device": "cpu",
+  "sample_stride": 5,
+  "imgsz": 640,
+  "torch_threads": 4,
+  "confidence_floor": 0.05,
+  "pose_iou_min": 0.3,
+  "runtime": {
+    "python": "3.12.0",
+    "torch": "2.14.0+cpu",
+    "ultralytics": "8.3.228"
+  },
+  "inputs": {
+    "archive": {
+      "file": "05_видео_и_разметка.zip",
+      "sha256": "d8f72ddf21437bceb6a248ea2b76adcc125eb68876e9b28c1b7c5eb5831260df"
+    },
+    "pose": {
+      "file": ".cv_runtime_assets\\yolo11n-pose.pt",
+      "sha256": "869e83fcdffdc7371fa4e34cd8e51c838cc729571d1635e5141e3075e9319dc0"
+    },
+    "yolo07": {
+      "file": "experiments\\07_стройка_native\\ppe_cppe.pt",
+      "sha256": "9e17ed35c209ebffd91249f686cc30ca965f6b2a026e43f991aa13f74305c326"
+    },
+    "r1": {
+      "file": "experiments\\08_ночь\\exp08\\R1_sh17_init_m960\\weights\\R1_sh17_init_m960.pt",
+      "sha256": "0ad316999f5c63911e352fac9676b356c11c2fccc6ef51c9bef03294c62c1bfb"
+    },
+    "rtdetr": {
+      "file": "experiments\\09_ночь\\exp09\\RT1_rtdetr_l_640\\RT1_rtdetr_l_640.pt",
+      "sha256": "554e8686554b84ef8cb1fbb6e574b4097bcf208056e880d2163cfa73dec2f3d2"
+    }
+  }
+}

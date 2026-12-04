@@ -1,0 +1,16 @@
+item,variant,C_crop,D1_detector_item,D2_detector_item+bare,F_fusion
+gloves,B_clip_probe,0.148,0.485,0.303,0.139
+gloves,B_clip_zeroshot,0.57,0.485,0.303,0.288
+gloves,B_dinov2b_probe,0.109,0.485,0.303,0.092
+gloves,B_dinov2s_probe,0.107,0.485,0.303,0.099
+gloves,REF_yolo11m_07,,0.485,0.303,
+helmet,B_clip_probe,0.075,0.357,0.216,0.075
+helmet,B_clip_zeroshot,0.161,0.357,0.216,0.12
+helmet,B_dinov2b_probe,0.056,0.357,0.216,0.058
+helmet,B_dinov2s_probe,0.068,0.357,0.216,0.063
+helmet,REF_yolo11m_07,,0.357,0.216,
+vest,B_clip_probe,0.12,0.367,0.217,0.115
+vest,B_clip_zeroshot,0.351,0.367,0.217,0.19
+vest,B_dinov2b_probe,0.114,0.367,0.217,0.116
+vest,B_dinov2s_probe,0.113,0.367,0.217,0.116
+vest,REF_yolo11m_07,,0.367,0.217,

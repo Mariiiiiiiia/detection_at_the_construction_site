@@ -1,0 +1,13 @@
+[ 0.00 h] detector weights: /kaggle/input/datasets/mariiiiiiiia/ppe-cppe-weights/ppe_cppe.pt
+[ 0.01 h] pose + matching cached for 1226 images in 0.7 min
+[ 0.02 h] detector evidence for 377 val/test persons
+[ 0.03 h] baseline done: dinov2s_probe
+[ 0.03 h] baseline done: clip_probe
+[ 0.04 h] baseline done: clip_zeroshot
+[ 0.04 h] SELFTEST baselines (DINOv2 probe, CLIP probe, CLIP zero-shot): OK
+[ 0.04 h] extras: {'baselines': True, 'rtdetr': False}
+[ 0.04 h] START baselines (DINOv2 small/base probe, CLIP probe, CLIP zero-shot)
+[ 0.05 h] baseline done: dinov2s_probe
+[ 0.08 h] baseline done: dinov2b_probe
+[ 0.10 h] baseline done: clip_probe
+[ 0.10 h] baseline done: clip_zeroshot

@@ -1,0 +1,4 @@
+variant,region,test_top1,train_worn,train_not_worn
+T2_s128_mixcut,head,0.9672130942344666,734,242
+T2_s128_mixcut,torso,0.9337748289108276,893,370
+T2_s128_mixcut,hand,0.9685039520263672,743,261

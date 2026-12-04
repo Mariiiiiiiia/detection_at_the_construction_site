@@ -1,0 +1,4 @@
+variant,region,test_top1,train_worn,train_not_worn
+T4_s128_all,head,0.9426229596138,734,242
+T4_s128_all,torso,0.9602649211883545,893,370
+T4_s128_all,hand,0.960629940032959,743,261

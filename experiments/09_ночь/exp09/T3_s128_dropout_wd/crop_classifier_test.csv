@@ -1,0 +1,4 @@
+variant,region,test_top1,train_worn,train_not_worn
+T3_s128_dropout_wd,head,0.9672130942344666,734,242
+T3_s128_dropout_wd,torso,0.9470198750495911,893,370
+T3_s128_dropout_wd,hand,0.9448819160461426,743,261

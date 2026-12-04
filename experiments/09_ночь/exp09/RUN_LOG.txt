@@ -1,0 +1,44 @@
+[ 0.00 h] detector weights: /kaggle/input/datasets/mariiiiiiiia/ppe-cppe-weights/ppe_cppe.pt
+[ 0.01 h] pose + matching cached for 1226 images in 0.7 min
+[ 0.02 h] detector evidence for 377 val/test persons
+[ 0.03 h] SELFTEST OK (yolo-cls): classifiers trained: ['head', 'torso', 'hand'] | person-level rows: 12
+[ 0.04 h] baseline done: dinov2s_probe
+[ 0.04 h] SELFTEST baselines FAILED (non-fatal, they will be skipped)
+[ 0.04 h] Traceback (most recent call last):
+  File "/tmp/ipykernel_25/580089462.py", line 11, in <cell line: 0>
+    rp, rc = run_baselines(tst, subset=sub, only=['dinov2s_probe', 'clip_zeroshot'])
+             ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_25/2298580646.py", line 64, in run_baselines
+    if sel.any(): meta.loc[sel, 'p'] = clip_zero_shot(meta.loc[sel, 'path'].tolist(), region)
+                                       ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_25/2298580646.py", line 36, in clip_zero_shot
+    tf = torch.nn.functional.normalize(m.get_text_features(**t).float(), dim=-1)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BaseModelOutputWithPooling' object has no attribute 'float'
+
+[ 0.06 h] SELFTEST RT-DETR: OK
+[ 0.06 h] extras: {'baselines': False, 'rtdetr': True}
+[ 0.06 h] START C1_s128_m25 {'model': 'yolo11s-cls.pt', 'imgsz': 128, 'margin': 0.25, 'seed': 0}
+[ 0.13 h] DONE C1_s128_m25 | fusion vs D2: [{'item': 'helmet', 'logloss': 0.12, 'delta_vs_D2': -0.098, 'delta_lo': -0.156, 'delta_hi': -0.025}, {'item': 'vest', 'logloss': 0.131, 'delta_vs_D2': -0.087, 'delta_lo': -0.122, 'delta_hi': -0.038}, {'item': 'gloves', 'logloss': 0.214, 'delta_vs_D2': -0.087, 'delta_lo': -0.147, 'delta_hi': -0.029}]
+[ 0.13 h] START C2_s224_m25 {'model': 'yolo11s-cls.pt', 'imgsz': 224, 'margin': 0.25, 'seed': 0}
+[ 0.22 h] DONE C2_s224_m25 | fusion vs D2: [{'item': 'helmet', 'logloss': 0.152, 'delta_vs_D2': -0.064, 'delta_lo': -0.108, 'delta_hi': -0.009}, {'item': 'vest', 'logloss': 0.102, 'delta_vs_D2': -0.115, 'delta_lo': -0.155, 'delta_hi': -0.072}, {'item': 'gloves', 'logloss': 0.166, 'delta_vs_D2': -0.136, 'delta_lo': -0.19, 'delta_hi': -0.079}]
+[ 0.22 h] START C3_m224_m25 {'model': 'yolo11m-cls.pt', 'imgsz': 224, 'margin': 0.25, 'seed': 0}
+[ 0.35 h] DONE C3_m224_m25 | fusion vs D2: [{'item': 'helmet', 'logloss': 0.168, 'delta_vs_D2': -0.048, 'delta_lo': -0.095, 'delta_hi': 0.005}, {'item': 'vest', 'logloss': 0.115, 'delta_vs_D2': -0.102, 'delta_lo': -0.136, 'delta_hi': -0.066}, {'item': 'gloves', 'logloss': 0.194, 'delta_vs_D2': -0.108, 'delta_lo': -0.161, 'delta_hi': -0.054}]
+[ 0.35 h] START C6_s128_m25_seed1 {'model': 'yolo11s-cls.pt', 'imgsz': 128, 'margin': 0.25, 'seed': 1}
+[ 0.43 h] DONE C6_s128_m25_seed1 | fusion vs D2: [{'item': 'helmet', 'logloss': 0.139, 'delta_vs_D2': -0.073, 'delta_lo': -0.125, 'delta_hi': -0.009}, {'item': 'vest', 'logloss': 0.124, 'delta_vs_D2': -0.094, 'delta_lo': -0.138, 'delta_hi': -0.045}, {'item': 'gloves', 'logloss': 0.157, 'delta_vs_D2': -0.139, 'delta_lo': -0.202, 'delta_hi': -0.068}]
+[ 0.43 h] START T1_s128_coslr {'model': 'yolo11s-cls.pt', 'imgsz': 128, 'margin': 0.25, 'seed': 0, 'extra': {'cos_lr': True}}
+[ 0.50 h] DONE T1_s128_coslr | fusion vs D2: [{'item': 'helmet', 'logloss': 0.126, 'delta_vs_D2': -0.091, 'delta_lo': -0.142, 'delta_hi': -0.032}, {'item': 'vest', 'logloss': 0.098, 'delta_vs_D2': -0.119, 'delta_lo': -0.151, 'delta_hi': -0.08}, {'item': 'gloves', 'logloss': 0.198, 'delta_vs_D2': -0.104, 'delta_lo': -0.17, 'delta_hi': -0.042}]
+[ 0.50 h] START T2_s128_mixcut {'model': 'yolo11s-cls.pt', 'imgsz': 128, 'margin': 0.25, 'seed': 0, 'extra': {'mixup': 0.2, 'cutmix': 0.2}}
+[ 0.56 h] DONE T2_s128_mixcut | fusion vs D2: [{'item': 'helmet', 'logloss': 0.118, 'delta_vs_D2': -0.099, 'delta_lo': -0.148, 'delta_hi': -0.04}, {'item': 'vest', 'logloss': 0.114, 'delta_vs_D2': -0.103, 'delta_lo': -0.144, 'delta_hi': -0.064}, {'item': 'gloves', 'logloss': 0.179, 'delta_vs_D2': -0.123, 'delta_lo': -0.197, 'delta_hi': -0.051}]
+[ 0.57 h] START T3_s128_dropout_wd {'model': 'yolo11s-cls.pt', 'imgsz': 128, 'margin': 0.25, 'seed': 0, 'extra': {'dropout': 0.3, 'weight_decay': 0.002}}
+[ 0.65 h] DONE T3_s128_dropout_wd | fusion vs D2: [{'item': 'helmet', 'logloss': 0.117, 'delta_vs_D2': -0.101, 'delta_lo': -0.156, 'delta_hi': -0.036}, {'item': 'vest', 'logloss': 0.125, 'delta_vs_D2': -0.092, 'delta_lo': -0.131, 'delta_hi': -0.045}, {'item': 'gloves', 'logloss': 0.192, 'delta_vs_D2': -0.11, 'delta_lo': -0.174, 'delta_hi': -0.05}]
+[ 0.65 h] START T4_s128_all {'model': 'yolo11s-cls.pt', 'imgsz': 128, 'margin': 0.25, 'seed': 0, 'extra': {'cos_lr': True, 'mixup': 0.2, 'cutmix': 0.2, 'dropout': 0.3, 'weight_decay': 0.002, 'erasing': 0.6}}
+[ 0.71 h] DONE T4_s128_all | fusion vs D2: [{'item': 'helmet', 'logloss': 0.152, 'delta_vs_D2': -0.065, 'delta_lo': -0.111, 'delta_hi': -0.014}, {'item': 'vest', 'logloss': 0.119, 'delta_vs_D2': -0.098, 'delta_lo': -0.141, 'delta_hi': -0.054}, {'item': 'gloves', 'logloss': 0.141, 'delta_vs_D2': -0.162, 'delta_lo': -0.23, 'delta_hi': -0.096}]
+[ 0.72 h] START C4_s128_m60 {'model': 'yolo11s-cls.pt', 'imgsz': 128, 'margin': 0.6, 'seed': 0}
+[ 0.78 h] DONE C4_s128_m60 | fusion vs D2: [{'item': 'helmet', 'logloss': 0.109, 'delta_vs_D2': -0.108, 'delta_lo': -0.154, 'delta_hi': -0.058}, {'item': 'vest', 'logloss': 0.142, 'delta_vs_D2': -0.075, 'delta_lo': -0.12, 'delta_hi': -0.02}, {'item': 'gloves', 'logloss': 0.159, 'delta_vs_D2': -0.143, 'delta_lo': -0.2, 'delta_hi': -0.091}]
+[ 0.80 h] START RT-DETR (cap 1.70 h)
+[ 2.06 h] DONE RT-DETR | test mAP50 0.556
+[ 2.07 h] START C5_n128_m25 {'model': 'yolo11n-cls.pt', 'imgsz': 128, 'margin': 0.25, 'seed': 0}
+[ 2.14 h] DONE C5_n128_m25 | fusion vs D2: [{'item': 'helmet', 'logloss': 0.132, 'delta_vs_D2': -0.086, 'delta_lo': -0.134, 'delta_hi': -0.023}, {'item': 'vest', 'logloss': 0.131, 'delta_vs_D2': -0.086, 'delta_lo': -0.133, 'delta_hi': -0.028}, {'item': 'gloves', 'logloss': 0.217, 'delta_vs_D2': -0.086, 'delta_lo': -0.161, 'delta_hi': 0.008}]
+[ 2.15 h] START C7_l288_m25 {'model': 'yolo11l-cls.pt', 'imgsz': 288, 'margin': 0.25, 'seed': 0}
+[ 2.31 h] DONE C7_l288_m25 | fusion vs D2: [{'item': 'helmet', 'logloss': 0.142, 'delta_vs_D2': -0.074, 'delta_lo': -0.117, 'delta_hi': -0.026}, {'item': 'vest', 'logloss': 0.132, 'delta_vs_D2': -0.086, 'delta_lo': -0.124, 'delta_hi': -0.041}, {'item': 'gloves', 'logloss': 0.168, 'delta_vs_D2': -0.134, 'delta_lo': -0.195, 'delta_hi': -0.072}]

@@ -1,0 +1,14 @@
+﻿protocol,source,group,item,model,method,parameters,threshold,alarm_samples,selected_on_dev,events_total,events_unscorable,events_detected,events_missed,events_with_new_alarm,false_alarms,true_alarms,false_alarms_per_1k,unseen_only_alarms,alarm_precision,frame_tp,frame_fn,frame_fp,frame_recall,frame_precision,coverage,retrospective
+video_25fps,video_postprocessing/metrics.csv,TEST,all,,E0_raw,,,,,66,,65,1,,136,113,13.2463,19,0.4538,13088,853,5382,0.9388,0.7086,1.0000,False
+video_25fps,video_postprocessing/metrics.csv,TEST,all,,E14_track_ema,,,,,66,,65,1,,61,66,5.9414,14,0.5197,13135,806,4077,0.9422,0.7631,0.9078,False
+video_25fps,video_postprocessing/metrics.csv,TEST,all,,E19_ema_helmet_visibility,,,,,66,,64,2,,60,65,5.8440,16,0.5200,13109,832,3933,0.9403,0.7692,0.9130,False
+video_25fps,video_postprocessing/metrics.csv,TEST,all,,E11_joint_crop,,,,,66,,25,41,,7,55,0.6818,6,0.8871,2649,11292,27,0.1900,0.9899,0.9319,True
+video_25fps,ensembles/metrics.csv,TEST,all,,E20_track_ensemble,,,,,66,,66,0,39,59,62,5.7466,13,0.5124,13254,687,4016,0.9507,0.7675,0.9932,False
+cpu_stride5,detector_cpu_s5/metrics.csv,TEST,all,yolo07,visible_window,,0.5000,1,True,66,3,62,4,51,178,167,86.7869,76,0.4841,2139,211,638,0.9102,0.7703,0.8303,
+cpu_stride5,detector_cpu_s5/metrics.csv,TEST,all,r1,window,,0.6000,1,True,66,3,63,3,49,220,166,107.2647,76,0.4301,2324,26,1426,0.9889,0.6197,0.9551,
+cpu_stride5,detector_cpu_s5/metrics.csv,TEST,all,rtdetr,visible_window,,0.4000,1,True,66,3,61,5,50,179,150,87.2745,75,0.4559,1935,415,653,0.8234,0.7477,0.8253,
+cpu_stride5,detector_cpu_mixes/metrics.csv,TEST,all,,late_vote,"(('r1', 'rtdetr'), 'unanimous', 'ensemble', 0.6)",,1,,66,3,62,4,50,197,168,96.0507,77,0.4603,2116,234,673,0.9004,0.7587,0.7397,
+cpu_stride5,detector_cpu_mixes/metrics.csv,TEST,all,,early_vote,"(('yolo07', 'rtdetr'), 'at_least_one', 'ensemble', 0.5)",,1,,66,3,61,5,50,189,166,92.1502,77,0.4676,2060,290,598,0.8766,0.7750,0.9970,
+cpu_stride5,detector_cpu_mixes/metrics.csv,TEST,all,,onset_review,"('rtdetr', 'yolo07', 'ensemble', 0.4, 4, 1)",,1,,66,3,62,4,50,185,163,90.1999,77,0.4684,2050,300,638,0.8723,0.7626,0.9783,
+cpu_stride5,detector_cpu_mixes/metrics.csv,TEST,all,,review_and_rescue,"('yolo07', 'rtdetr', 'ensemble', 0.4, 2, 2, False)",,1,,66,3,63,3,51,186,164,90.6875,76,0.4686,2196,154,698,0.9345,0.7588,0.9875,
+cpu_stride5,detector_cpu_mixes/metrics.csv,TEST,all,,three_roles,"(('rtdetr', 'yolo07', 'r1'), (0.5, 0.5, 0.4), 4, 1, True)",,1,,66,3,62,4,50,188,167,91.6626,77,0.4704,2223,127,682,0.9460,0.7652,0.9798,
