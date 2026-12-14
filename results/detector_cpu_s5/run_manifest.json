@@ -20,15 +20,15 @@
       "sha256": "869e83fcdffdc7371fa4e34cd8e51c838cc729571d1635e5141e3075e9319dc0"
     },
     "yolo07": {
-      "file": "experiments\\07_стройка_native\\ppe_cppe.pt",
+      "file": "experiments\\07_construction_ppe_training\\ppe_cppe.pt",
       "sha256": "9e17ed35c209ebffd91249f686cc30ca965f6b2a026e43f991aa13f74305c326"
     },
     "r1": {
-      "file": "experiments\\08_ночь\\exp08\\R1_sh17_init_m960\\weights\\R1_sh17_init_m960.pt",
+      "file": "experiments\\08_construction_ppe_training_comparison\\exp08\\R1_sh17_init_m960\\weights\\R1_sh17_init_m960.pt",
       "sha256": "0ad316999f5c63911e352fac9676b356c11c2fccc6ef51c9bef03294c62c1bfb"
     },
     "rtdetr": {
-      "file": "experiments\\09_ночь\\exp09\\RT1_rtdetr_l_640\\RT1_rtdetr_l_640.pt",
+      "file": "experiments\\09_roi_classifiers_and_rtdetr\\exp09\\RT1_rtdetr_l_640\\RT1_rtdetr_l_640.pt",
       "sha256": "554e8686554b84ef8cb1fbb6e574b4097bcf208056e880d2163cfa73dec2f3d2"
     }
   }

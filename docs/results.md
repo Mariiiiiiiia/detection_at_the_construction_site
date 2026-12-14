@@ -97,7 +97,7 @@ E14 воздерживается лишь на 2,65% размеченных `uns
 
 ```powershell
 $archive = (Get-ChildItem -Filter '05*.zip' | Select-Object -First 1).FullName
-python scripts/compare_video_postprocessing.py $archive --sweep --crop-model experiments/10_голова_dinov2/crop_head.npz
+python scripts/compare_video_postprocessing.py $archive --sweep --crop-model experiments/10_dinov2_classifier/crop_head.npz
 python scripts/run_video.py --video clip.mp4 --sequences clip_labeled.npz --out smoothed.mp4 --postprocess E14_track_ema
 ```
 
@@ -174,7 +174,7 @@ CLIP и RT-DETR из эксперимента 09 на этих же кадрах
 
 ```powershell
 $archive = (Get-ChildItem -Filter '05*.zip' | Select-Object -First 1).FullName
-python scripts/compare_evidence_postprocessing.py $archive experiments/10_голова_dinov2/crop_head.npz
+python scripts/compare_evidence_postprocessing.py $archive experiments/10_dinov2_classifier/crop_head.npz
 ```
 
 ### Комбинации сигналов и правил выдачи тревог
@@ -212,7 +212,7 @@ Leave-One-Clip-Out с повторным подбором на пяти DEV-кл
 
 ```powershell
 $archive = (Get-ChildItem -Filter '05*.zip' | Select-Object -First 1).FullName
-python scripts/compare_ensembles.py $archive experiments/10_голова_dinov2/crop_head.npz
+python scripts/compare_ensembles.py $archive experiments/10_dinov2_classifier/crop_head.npz
 python scripts/run_video.py --video clip.mp4 --sequences clip_labeled.npz --out combined.mp4 --postprocess E20_track_ensemble
 ```
 
@@ -240,9 +240,9 @@ $env:PYTHONPATH = (Resolve-Path .cv_runtime).Path
 $env:YOLO_CONFIG_DIR = (Resolve-Path .cv_runtime_assets).Path
 $archive = (Get-ChildItem -Filter '05*.zip' | Select-Object -First 1).FullName
 python scripts/compare_detectors_cpu.py $archive --pose .cv_runtime_assets/yolo11n-pose.pt --stride 5 --out results/detector_cpu_s5 --reuse `
-  --model yolo07 yolo 'experiments/07_стройка_native/ppe_cppe.pt' `
-  --model r1 yolo 'experiments/08_ночь/exp08/R1_sh17_init_m960/weights/R1_sh17_init_m960.pt' `
-  --model rtdetr rtdetr 'experiments/09_ночь/exp09/RT1_rtdetr_l_640/RT1_rtdetr_l_640.pt'
+  --model yolo07 yolo 'experiments/07_construction_ppe_training/ppe_cppe.pt' `
+  --model r1 yolo 'experiments/08_construction_ppe_training_comparison/exp08/R1_sh17_init_m960/weights/R1_sh17_init_m960.pt' `
+  --model rtdetr rtdetr 'experiments/09_roi_classifiers_and_rtdetr/exp09/RT1_rtdetr_l_640/RT1_rtdetr_l_640.pt'
 python scripts/compare_cpu_detector_votes.py $archive results/detector_cpu_s5
 ```
 
@@ -339,15 +339,15 @@ python scripts/compare_crop_logit_veto.py "05_видео_и_разметка.zip
 ## Детекторы
 | запуск | конфигурация | mAP50 | где |
 |---|---|---|---|
-| I1 | SH17, yolo11s, 640 px | 0.730 (SH17 val) | `01_детектор/I1_yolo11s_640` |
-| I3 | SH17, yolo11m, 960 px | 0.771 (SH17 val) | `01_детектор/I3_yolo11m_960` |
+| I1 | SH17, yolo11s, 640 px | 0.730 (SH17 val) | `01_sh17_training/I1_yolo11s_640` |
+| I3 | SH17, yolo11m, 960 px | 0.771 (SH17 val) | `01_sh17_training/I3_yolo11m_960` |
 | I4 | I3 + оверсэмплинг редких классов | не получен (папка пуста) | — |
-| 07 | Construction-PPE, 11 родных классов, yolo11m/960 | 0.537 (test) | `07_стройка_native/ppe_cppe.pt` |
+| 07 | Construction-PPE, 11 родных классов, yolo11m/960 | 0.537 (test) | `07_construction_ppe_training/ppe_cppe.pt` |
 
-Перенос I3 без дообучения на стройку (Construction-PPE test, 141 изображение): 0.771 → 0.398; хуже всего классы «голая голова» и «голая рука» (0.145 и 0.035). Калибровку нужно подгонять под домен (`06_стройка_Construction-PPE/params_cppe.json`). Порядок классов SH17 проверен (`02_проверка_порядка_классов`).
+Перенос I3 без дообучения на стройку (Construction-PPE test, 141 изображение): 0.771 → 0.398; хуже всего классы «голая голова» и «голая рука» (0.145 и 0.035). Калибровку нужно подгонять под домен (`06_construction_ppe_transfer/params_cppe.json`). Порядок классов SH17 проверен (`02_sh17_label_check`).
 
 ## Ночь 08: 7 вариантов детектора на Construction-PPE (9 ч)
-Папка `08_ночь/exp08/` (сводка `summary/paper_table.csv`), дополнительный анализ `08_ночь/extra_offline_analysis.md`.
+Папка `08_construction_ppe_training_comparison/exp08/` (сводка `summary/paper_table.csv`), дополнительный анализ `08_construction_ppe_training_comparison/extra_offline_analysis.md`.
 
 | запуск | конфигурация | mAP50 (11 кл.) | обучение, мин |
 |---|---|---|---|
@@ -367,8 +367,8 @@ python scripts/compare_crop_logit_veto.py "05_видео_и_разметка.zip
 - Шум между зёрнами по no_* классам до 0.08 AP50: меньшие различия незначимы.
 
 ## Ночь 09: классификаторы вырезок по позе
-Папка `09_ночь/exp09/`, вывод — `09_ночь/РЕЗУЛЬТАТЫ_09.md`; DINOv2 и CLIP — `09_ночь/09b_baselines/`.
+Папка `09_roi_classifiers_and_rtdetr/exp09/`, вывод — `09_roi_classifiers_and_rtdetr/РЕЗУЛЬТАТЫ_09.md`; DINOv2 и CLIP — `09_roi_classifiers_and_rtdetr/09b_baselines/`.
 - Слияние детектора с классификатором вырезки: logloss −0.08…−0.12 к детектору с «голой частью» (значимо в 31 из 33 случаев).
 - Выбор архитектуры классификатора (размер, разрешение, аугментации) — в пределах шума.
 - Замороженный DINOv2 + линейный слой лучше дообученного YOLO-cls: шлем 0.058 против 0.134, перчатки 0.092 против 0.180, жилет равен.
-- Итоговая голова для видео: `10_голова_dinov2/crop_head.npz`.
+- Итоговая голова для видео: `10_dinov2_classifier/crop_head.npz`.
